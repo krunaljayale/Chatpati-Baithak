@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* We removed the :root and body styles that were forcing 
+  the black/white theme. Now your page.tsx classes 
+  (like bg-orange-50) will work perfectly. 
+*/
